@@ -1,0 +1,6 @@
+{
+  "name": "KataGo Web",
+  "description": "Play Go against the open-source KataGo engine directly in your browser. Features a clean, single-screen UI and full board visualization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

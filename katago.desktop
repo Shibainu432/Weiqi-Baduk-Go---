@@ -1,0 +1,6 @@
+[Desktop Entry]
+Name=KataGo
+Exec=katago
+Icon=katago
+Type=Application
+Categories=Game;
